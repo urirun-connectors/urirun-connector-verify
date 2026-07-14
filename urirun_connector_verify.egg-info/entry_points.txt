@@ -1,0 +1,2 @@
+[urirun.bindings]
+verify = urirun_connector_verify.core:urirun_bindings

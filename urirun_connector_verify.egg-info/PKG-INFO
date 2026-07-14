@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: urirun-connector-verify
+Version: 0.1.0
+Summary: Done-validation: acceptance_criteria jako sprawdzalne checki (verify://) — symetria do inverse.
+Author: Tom Sapletta
+License: Apache-2.0
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: urirun>=0.4.14
+
+verify:// connector — done-validation (acceptance_criteria jako checki).

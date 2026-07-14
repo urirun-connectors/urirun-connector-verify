@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "urirun-connector-verify"
+version = "0.1.0"
+description = "Done-validation: acceptance_criteria jako sprawdzalne checki (verify://) — symetria do inverse."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Tom Sapletta" }]
+dependencies = ["urirun>=0.4.14"]
+[project.entry-points."urirun.bindings"]
+verify = "urirun_connector_verify.core:urirun_bindings"
+[tool.setuptools.packages.find]
+include = ["urirun_connector_verify*"]
